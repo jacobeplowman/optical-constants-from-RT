@@ -37,6 +37,10 @@ starts. With `AUTO_LORENTZ` the number of Lorentz oscillators is scanned (0, 1, 
 if its rms misfit is more than 10 % below the best model with fewer oscillators. After the fit the same model is
 refitted with the Drude term removed, to show whether the data need a plasma frequency.
 
+The 10 % threshold is a practical choice, not a statistical criterion. Neighbouring numbers of oscillators can fit
+almost equally well and give different plasma energies (the screened value in particular), so compare the rows of
+`model_comparison.txt`, refit with the neighbouring numbers, and report that spread as part of the uncertainty.
+
 The standard errors printed are from the least-squares covariance. They assume the model is right and are a lower
 limit. The spread between starts, between numbers of oscillators and between runs with different fixed inputs is
 the better guide.
