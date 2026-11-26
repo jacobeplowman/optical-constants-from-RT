@@ -1,0 +1,47 @@
+RUN example_1_synthetic_TCO_on_glass    data file: data/example_synthetic_TCO_on_glass.csv    441 points, 300-2500 nm
+light enters from the top of the stack; angle of incidence T 0.0 deg, R 8.0 deg; unpolarised
+
+QUALITY OF FIT (rms difference between model and data, in absolute % of T or R)
+  T: 0.296 %
+  R: 0.308 %
+  same model WITHOUT the Drude term, refitted: T 26.925 %, R 20.407 %
+  (if these are not clearly larger than the values above, the data do not need / do not fix a plasma frequency)
+
+FITTED PARAMETERS (best of 3 starts)
+  std.err = 1-sigma from the least-squares covariance. It assumes the model is right and the points are
+  independent, so it is a LOWER limit of the real uncertainty.
+  parameter                                 value      std.err   bounds                 note
+  film.thickness_nm                        249.69          0.2   (150, 400)         
+  film.eps_inf                             3.8067       0.0099   (1, 8)             
+  film.lorentz1.strength                  0.60182        0.007   (0, 5)             
+  film.lorentz1.E0_eV                       4.794        0.005   (3.5, 8)           
+  film.lorentz1.gamma_eV                  0.49433       0.0053   (0.01, 3)          
+  film.drude1.Ep_eV                        1.9021       0.0012   (0.3, 4)           
+  film.drude1.gamma_eV                    0.10997      0.00012   (0.01, 1)          
+
+SPREAD BETWEEN THE 3 STARTS (a well-fixed parameter comes out the same from every start)
+  film.thickness_nm                  249.69  249.69  249.69
+  film.eps_inf                       3.8067  3.8067  3.8067
+  film.lorentz1.strength             0.60182  0.60182  0.60182
+  film.lorentz1.E0_eV                4.794  4.794  4.794
+  film.lorentz1.gamma_eV             0.49433  0.49433  0.49433
+  film.drude1.Ep_eV                  1.9021  1.9021  1.9021
+  film.drude1.gamma_eV               0.10997  0.10997  0.10997
+  sum of squared residuals:          0.0080501  0.0080501  0.0080501
+
+PLASMA FREQUENCY: layer 'film', Drude term 1
+  plasma energy Ep (unscreened)        = 1.9021 +- 0.0012 eV
+  plasma frequency omega_p = Ep / hbar = 2.8898e+15 +- 1.8e+12 rad/s
+  plasma frequency f_p = omega_p / 2pi = 4.5992e+14 Hz
+  as a wavenumber                      = 15341 +- 9 cm^-1
+  as a wavelength (1239.84 / Ep)       = 652 nm
+  rough estimate Ep/sqrt(eps_inf)      = 0.9749 eV = 1272 nm   (eps_inf = 3.8067; ignores the Lorentz terms: quote the SCREENED PLASMA ENERGY line below instead)
+  damping Gamma                        = 0.1100 +- 0.0001 eV   (scattering time hbar/Gamma = 5.99 fs)
+  optical DC resistivity Gamma/(hbar eps0 omega_p^2) = 2.260e-04 ohm cm   (no effective mass needed)
+  with effective mass m* = 0.350 m_e (ASSUMED, set EFFECTIVE_MASS):
+      carrier density N = eps0 m* omega_p^2 / e^2 = 9.184e+20 cm^-3
+      optical mobility e hbar / (m* Gamma)        = 30.08 cm2/Vs
+  SCREENED PLASMA ENERGY = eps1 = 0 crossing of the full fitted model = 0.8970 eV = 1382 nm   (inside the measured range; this is what papers call the
+      screened plasma energy when they read it from eps1 = 0; compare THIS with literature values)
+  Ep is most strongly correlated with: film.thickness_nm (-0.80), film.eps_inf (0.60), film.lorentz1.E0_eV (-0.29)
+  (|correlation| above about 0.95 means the two values trade off: fix one of them from another measurement)

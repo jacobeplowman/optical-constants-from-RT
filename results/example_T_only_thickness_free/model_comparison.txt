@@ -1,0 +1,13 @@
+AUTOMATIC CHOICE OF THE NUMBER OF LORENTZ OSCILLATORS (layer 'film')
+rule: a row is accepted if its rms is more than 10 % below the best row above it; the last accepted row is chosen
+rms = rms difference model - data over all fitted T and R points, absolute %; one start per row
+
+  oscillators  fitted parameters   rms (%)    Ep (eV)   std.err   chosen
+       0              4            0.862     2.8766    0.0103   
+       1              7            0.606     2.6286    0.0999   
+       2             10            0.110     4.9299    0.0143   <==
+       3             13            0.166     4.7020    0.0195   
+       4             16            0.110     4.9299    0.0182   
+
+Look at the Ep column: if Ep changes a lot from row to row, the plasma energy depends on the model chosen,
+and the honest uncertainty of Ep is that spread, not the std.err of one row.

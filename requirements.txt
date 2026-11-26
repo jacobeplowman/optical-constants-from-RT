@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+matplotlib
+# only needed for tests/check_against_tmm.py:
+tmm

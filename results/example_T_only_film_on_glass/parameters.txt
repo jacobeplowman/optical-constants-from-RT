@@ -1,0 +1,50 @@
+RUN example_T_only_film_on_glass    data file: data/example_T_only_film_on_glass.csv    439 points, 310-2500 nm
+light enters from the top of the stack; angle of incidence T 0.0 deg, R 8.0 deg; unpolarised
+
+QUALITY OF FIT (rms difference between model and data, in absolute % of T or R)
+  T: 0.096 %
+  same model WITHOUT the Drude term, refitted: T 2.304 %
+  (if these are not clearly larger than the values above, the data do not need / do not fix a plasma frequency)
+
+FITTED PARAMETERS (best of 3 starts)
+  std.err = 1-sigma from the least-squares covariance. It assumes the model is right and the points are
+  independent, so it is a LOWER limit of the real uncertainty.
+  parameter                                 value      std.err   bounds                 note
+  film.eps_inf                             5.5678        0.054   (1, 8)             
+  film.lorentz1.strength                  0.31129       0.0066   (0, 10)            
+  film.lorentz1.E0_eV                      1.7018       0.0017   (0.496, 5.999)     
+  film.lorentz1.gamma_eV                    1.021         0.01   (0.02, 5)          
+  film.lorentz2.strength                  0.22413        0.018   (0, 10)            
+  film.lorentz2.E0_eV                      4.0831        0.082   (0.496, 5.999)     
+  film.lorentz2.gamma_eV                   2.0855         0.17   (0.02, 5)          
+  film.drude1.Ep_eV                        4.0043       0.0029   (0.5, 7)           
+  film.drude1.gamma_eV                    0.25203       0.0028   (0.02, 3)          
+
+SPREAD BETWEEN THE 3 STARTS (a well-fixed parameter comes out the same from every start)
+  film.eps_inf                       5.5678  5.5678  5.5678
+  film.lorentz1.strength             0.22413  0.31129  0.22413
+  film.lorentz1.E0_eV                4.0831  1.7018  4.0831
+  film.lorentz1.gamma_eV             2.0855  1.021  2.0855
+  film.lorentz2.strength             0.31129  0.22413  0.31129
+  film.lorentz2.E0_eV                1.7018  4.0831  1.7018
+  film.lorentz2.gamma_eV             1.021  2.0855  1.021
+  film.drude1.Ep_eV                  4.0043  4.0043  4.0043
+  film.drude1.gamma_eV               0.25203  0.25203  0.25203
+  sum of squared residuals:          0.00040717  0.00040717  0.00040717
+
+PLASMA FREQUENCY: layer 'film', Drude term 1
+  plasma energy Ep (unscreened)        = 4.0043 +- 0.0029 eV
+  plasma frequency omega_p = Ep / hbar = 6.0837e+15 +- 4.5e+12 rad/s
+  plasma frequency f_p = omega_p / 2pi = 9.6825e+14 Hz
+  as a wavenumber                      = 32297 +- 24 cm^-1
+  as a wavelength (1239.84 / Ep)       = 310 nm
+  rough estimate Ep/sqrt(eps_inf)      = 1.6970 eV = 731 nm   (eps_inf = 5.5678; ignores the Lorentz terms: quote the SCREENED PLASMA ENERGY line below instead)
+  damping Gamma                        = 0.2520 +- 0.0028 eV   (scattering time hbar/Gamma = 2.61 fs)
+  optical DC resistivity Gamma/(hbar eps0 omega_p^2) = 1.168e-04 ohm cm   (no effective mass needed)
+  with effective mass m* = 1.000 m_e (ASSUMED, set EFFECTIVE_MASS):
+      carrier density N = eps0 m* omega_p^2 / e^2 = 1.163e+22 cm^-3
+      optical mobility e hbar / (m* Gamma)        = 4.59 cm2/Vs
+  SCREENED PLASMA ENERGY = eps1 = 0 crossing of the full fitted model = 1.6297 eV = 761 nm   (inside the measured range; this is what papers call the
+      screened plasma energy when they read it from eps1 = 0; compare THIS with literature values)
+  Ep is most strongly correlated with: film.eps_inf (0.96), film.lorentz2.gamma_eV (-0.94), film.lorentz2.strength (-0.91)
+  (|correlation| above about 0.95 means the two values trade off: fix one of them from another measurement)

@@ -1,0 +1,7 @@
+layer,quantity,value,unit
+film,screened plasma energy (eps1 = 0 crossing of the fitted model),0.8969859485006653,eV
+film,screened plasma energy as a wavelength,1382.2312223200677,nm
+film,unscreened plasma energy (Drude Ep),1.9020868745920259,eV
+film,damping (Drude Gamma),0.10996863878052301,eV
+,"rms difference model - data, T",0.2962032519533898,%
+,"rms difference model - data, R",0.3079058555756806,%

@@ -1,0 +1,46 @@
+# SiO2: Kischkat et al. 2012: SiO2 film SO40-200 (reactive sputtering, 1503 nm); n 0.33-1.5 um
+# form: thin_film ; phase: amorphous ; film thickness: 1503 nm
+# source: J. Kischkat, S. Peters, B. Gruska, M. Semtsiv, M. Chashnikova, M. Klinkmuller, O. Fedosenko, S. Machulik, A. Aleksandrova, G. Monastyrskyi, Y. Flores, W. T. Masselink, Mid-infrared optical properties of thin films of aluminum oxide, titanium dioxide, silicon dioxide, aluminum nitride, and silicon nitride, Appl. Opt. 51, 6789-6798 (2012) doi:10.1364/AO.51.006789 ; doi 10.1364/AO.51.006789
+# what the numbers are: extracted exactly from the vector PDF figure (one path per sample, identified by its legend dash pattern); axes calibrated on tick marks; checked against the n(632.8 nm) values printed in the text (agreement within 0.0003) and by overlay
+# k: as given by the source
+# 39 points, 341-1413 nm. Copied from Jacob Plowman's n,k collection; wavelength converted from um to nm, nothing else changed.
+wavelength_nm,n,k
+341.146,1.48224,0
+348.791,1.48083,0
+356.831,1.47944,0
+365.295,1.47808,0
+374.221,1.47674,0
+383.64,1.47543,0
+393.597,1.47414,0
+404.137,1.47288,0
+415.312,1.47165,0
+427.175,1.47045,0
+439.796,1.46928,0
+453.245,1.46813,0
+467.607,1.46701,0
+482.97,1.46593,0
+499.448,1.46488,0
+517.159,1.46385,0
+536.251,1.46286,0
+556.88,1.46191,0
+579.247,1.46098,0
+579.646,1.46096,0
+580.046,1.46095,0
+599.215,1.46024,0
+619.771,1.45955,0
+641.857,1.45888,0
+665.659,1.45824,0
+691.376,1.45761,0
+719.243,1.45701,0
+749.541,1.45643,0
+782.595,1.45587,0
+818.8,1.45534,0
+858.612,1.45483,0
+902.6,1.45434,0
+951.448,1.45387,0
+1006.01,1.45343,0
+1067.33,1.45301,0
+1136.74,1.45262,0
+1215.94,1.45225,0
+1307.17,1.45191,0
+1413.35,1.45159,0
